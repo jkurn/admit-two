@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%272%27 y=%278%27 width=%2728%27 height=%2716%27 rx=%274%27 fill=%27%23a8c3a0%27/%3E%3C/svg%3E">
+<title>admit two</title>
+<meta name="description" content="Design a ticket, record a personal message, and turn any plan into something special.">
+</head><body>
+<a class="logo" href="./">admit two</a>
+<main id="landing">
+  <h1>Make every invite feel special</h1>
+  <p class="sub">Design a ticket, record a personal message, and turn any plan into something special</p>
+  <div class="stage"><div class="float"><div class="tilt" id="tilt"></div></div></div>
+  <a class="btn" href="create.html">Create your ticket</a>
+  <p class="fine">No sign-up needed · ready in a minute</p>
+</main>
+<main id="invite" hidden>
+  <p class="eyebrow">You’re invited to</p>
+  <h1 id="h1" style="margin-top:12px"></h1>
+  <div class="stage"><div class="float"><div class="tilt" id="itilt"></div></div></div>
+  <div class="voice-wrap hidden" id="voice"></div>
+  <a class="btn" href="create.html" style="margin-top:26px">Create your own ticket ✦</a>
+</main>
+<main id="oops" hidden>
+  <h1>This invite can’t be opened</h1>
+  <p class="sub" id="oops-msg">The link may be cut short or mistyped. Ask the sender for a new one.</p>
+  <a class="btn" href="create.html" style="margin-top:24px">Create your ticket</a>
+</main>
+<footer>admit two · made without a server, the whole invite lives in the link</footer>
+<script src="codec.js"></script>
+<script src="ticket.js"></script>
+<script src="home.js"></script>
+<script src="invite.js"></script>
+</body></html>
